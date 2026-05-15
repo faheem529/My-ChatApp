@@ -1,0 +1,21 @@
+{
+  "name": "pulse-chat",
+  "version": "1.0.0",
+  "description": "Full-stack real-time chat app with React, Express, and Socket.io.",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/start-dev.js",
+    "dev:backend": "npm.cmd --workspace backend run dev",
+    "dev:frontend": "npm.cmd --workspace frontend run dev -- --host 127.0.0.1",
+    "build": "npm.cmd --workspace frontend run build",
+    "start:backend": "npm.cmd --workspace backend start"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
